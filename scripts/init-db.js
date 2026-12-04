@@ -30,7 +30,7 @@ db.exec("PRAGMA foreign_keys = ON;");
 // Create our tables
 db.exec(schema);
 
-console.log("Mobile Auto Basics database initialized!");
+console.log("Secure Auto database initialized!");
 
 // Close the database connection
 db.close();

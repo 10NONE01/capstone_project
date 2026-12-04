@@ -1,182 +1,196 @@
-
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mobile Auto Basics</title>
+    <title>Secure Auto</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-
 <header>
-    <nav class="navbar">
+    <nav class="navbar container">
 
         <div class="brand">
-            <img src="assets/images/logo.png"
-                 alt="Mobile Auto Basics Logo"
+            <img src="assets/images/SecAuto%20Treadmark%20Logo.png"
+                 alt="Secure Auto logo"
                  class="logo">
 
-            <h2>Mobile Auto Basics</h2>
+            <div>
+                <h2>Secure Auto</h2>
+                <p class="brand-subtitle">Capstone Team Project</p>
+            </div>
         </div>
 
         <div class="nav-links">
-            
             <a href="#home">Home</a>
             <a href="#services">Services</a>
             <a href="#about">About</a>
+            <a href="#contact">Contact</a>
             <a href="login.html" class="login-btn">Login</a>
-
         </div>
 
     </nav>
 </header>
 
-
-    
 <main>
 
     <section class="hero" id="home">
+        <div class="container hero-layout">
+            <div class="hero-content">
+                <span class="section-tag">FIU Cybersecurity Capstone</span>
 
-        <div class="hero-content">
+                <h1>Secure Auto brings mobile mechanic support and secure account access together.</h1>
 
-            <h3>PROFESSIONAL MOBILE MECHANIC SERVICES</h3>
+                <p>
+                    Secure Auto is our team capstone project. It demonstrates how a mobile mechanic website can
+                    combine a clean customer experience with authentication, role-based access control, and protected
+                    dashboard features.
+                </p>
 
-            <h1>Your Car. Our Expertise. Your Location.</h1>
+                <div class="hero-buttons">
+                    <a href="login.html" class="primary-btn">
+                        Open the Portal
+                    </a>
 
-            <p>
-                Reliable automotive repairs and maintenance
-                delivered directly to your location.
-            </p>
+                    <a href="#services" class="secondary-btn">
+                        Explore Services
+                    </a>
+                </div>
 
-            <div class="hero-buttons">
-                <a href="#" class="primary-btn">
-                    Book an Appointment
-                </a>
-
-                <a href="#services" class="secondary-btn">
-                    Our Services
-                </a>
+                <div class="hero-highlights">
+                    <div class="highlight-card">
+                        <strong>3 user roles</strong>
+                        <span>Customer, Mechanic, and Admin</span>
+                    </div>
+                    <div class="highlight-card">
+                        <strong>Secure login</strong>
+                        <span>Authentication with protected sessions</span>
+                    </div>
+                    <div class="highlight-card">
+                        <strong>RBAC demo</strong>
+                        <span>Role-based access control in action</span>
+                    </div>
+                </div>
             </div>
 
+            <div class="hero-panel">
+                <div class="hero-panel-card">
+                    <span class="panel-label">Project Focus</span>
+                    <h3>Cybersecurity concepts inside a practical web application</h3>
+                    <ul>
+                        <li>Secure sign in for three roles</li>
+                        <li>Protected routes and data access</li>
+                        <li>Audit logging and dashboard separation</li>
+                    </ul>
+                </div>
+            </div>
         </div>
-
     </section>
 
-<!-- Services Section -->
-<section class="services" id="services">
+    <section class="services" id="services">
+        <div class="container">
+            <div class="services-heading">
+                <h3>WHAT WE OFFER</h3>
+                <h2>Core Service Examples</h2>
+                <p>
+                    The site is built around a mobile mechanic business model and demonstrates a few of the most common
+                    automotive services.
+                </p>
+            </div>
 
-    <div class="services-heading">
-        <h3>WHAT WE OFFER</h3>
-        <h2>Our Services</h2>
-        <p>
-            Professional automotive maintenance
-            and repairs at your location.
-        </p>
-    </div>
+            <div class="services-grid">
 
-    <div class="services-grid">
+                <div class="service-card">
+                    <h3>Oil Changes</h3>
+                    <p>Routine oil and filter replacement performed at the customer's location.</p>
+                </div>
 
-        <div class="service-card">
-            <h3>Oil Changes</h3>
-            <p>Oil and filter replacement.</p>
+                <div class="service-card">
+                    <h3>Brake Services</h3>
+                    <p>Brake pads, rotors, inspections, and related repair checks.</p>
+                </div>
+
+                <div class="service-card">
+                    <h3>Suspension</h3>
+                    <p>Steering and suspension service examples for ride and handling concerns.</p>
+                </div>
+
+                <div class="service-card">
+                    <h3>Alternators</h3>
+                    <p>Charging system diagnosis and alternator replacement demonstrations.</p>
+                </div>
+
+                <div class="service-card">
+                    <h3>Cooling Systems</h3>
+                    <p>Radiator, thermostat, and cooling system service requests.</p>
+                </div>
+
+                <div class="service-card">
+                    <h3>Tune-Ups</h3>
+                    <p>Spark plugs and related maintenance represented in a simple service catalog.</p>
+                </div>
+
+            </div>
         </div>
+    </section>
 
-        <div class="service-card">
-            <h3>Brake Services</h3>
-            <p>Brake pads, rotors, and inspections.</p>
+    <section class="about" id="about">
+        <div class="container about-layout">
+            <div class="about-content">
+
+                <h3>WHO WE ARE</h3>
+
+                <h2>About Secure Auto</h2>
+
+                <p>
+                    Secure Auto is the name of our capstone team project. The website represents a mobile mechanic
+                    business while also serving as a demonstration platform for cybersecurity concepts.
+                </p>
+
+                <p>
+                    Instead of focusing only on scheduling and service information, the project also highlights how
+                    secure login, protected routes, and role-based dashboards can be implemented in a realistic web
+                    application.
+                </p>
+
+                <ul>
+                    <li>Customer, mechanic, and administrator access levels</li>
+                    <li>Simple dashboard views connected to the backend</li>
+                    <li>Security-focused design for a college capstone demonstration</li>
+                </ul>
+
+            </div>
+
+            <div class="about-image">
+                <img src="assets/images/SecAuto%20Treadmark%20Logo.png"
+                     alt="Secure Auto logo">
+                <p class="about-image-caption">Secure Auto — FIU Cybersecurity Capstone Team</p>
+            </div>
         </div>
+    </section>
 
-        <div class="service-card">
-            <h3>Suspension</h3>
-            <p>Suspension and steering repairs.</p>
+    <section class="contact" id="contact">
+        <div class="container contact-card">
+            <h2>Ready to Explore the Demo?</h2>
+
+            <p>
+                Sign in with the demo accounts to view how Secure Auto changes the dashboard experience for each role.
+            </p>
+
+            <a href="login.html" class="primary-btn">
+                Go to Login
+            </a>
         </div>
-
-        <div class="service-card">
-            <h3>Alternators</h3>
-            <p>Alternator and charging system repairs.</p>
-        </div>
-
-        <div class="service-card">
-            <h3>Cooling Systems</h3>
-            <p>Radiators and thermostats.</p>
-        </div>
-
-        <div class="service-card">
-            <h3>Tune-Ups</h3>
-            <p>Spark plugs and engine maintenance.</p>
-        </div>
-
-    </div>
-
-</section>
-
-
-<!-- About Section -->
-<section class="about" id="about">
-
-    <div class="about-content">
-
-        <h3>WHO WE ARE</h3>
-
-        <h2>About Mobile Auto Basics</h2>
-
-        <p>
-            Mobile Auto Basics brings convenient
-            automotive maintenance and repair
-            services directly to your location.
-        </p>
-
-        <p>
-            Our goal is to make vehicle maintenance
-            easier by providing dependable service
-            and clear communication.
-        </p>
-
-        <ul>
-            <li>Convenient mobile mechanic services</li>
-            <li>Vehicle maintenance and repairs</li>
-            <li>Clear service communication</li>
-        </ul>
-
-    </div>
-
-    <div class="about-image">
-        <img src="assets/images/logo.png"
-             alt="Mobile Auto Basics Logo">
-    </div>
-
-</section>
-
-
-<!-- Contact Section -->
-<section class="contact" id="contact">
-
-    <h2>Get in Touch</h2>
-
-    <p>
-        Have questions about our services?
-        Contact Mobile Auto Basics or request
-        an appointment.
-    </p>
-
-    <a href="#" class="primary-btn">
-        Book an Appointment
-    </a>
-
-</section>
-
-
+    </section>
 
 </main>
 
 <footer>
     <p>
-        &copy; 2026 Mobile Auto Basics.
-        All rights reserved.
+        &copy; 2026 Secure Auto. FIU Cybersecurity Capstone Project.
     </p>
 </footer>
 

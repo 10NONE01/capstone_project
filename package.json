@@ -2,7 +2,7 @@
 {
   "name": "capstone_project",
   "version": "1.0.0",
-  "description": "SecureAuto - Mobile Auto Basics Cybersecurity Capstone",
+  "description": "SecureAuto - Secure Auto Cybersecurity Capstone",
   "main": "server.js",
   "scripts": {
     "start": "node --env-file=.env server.js",

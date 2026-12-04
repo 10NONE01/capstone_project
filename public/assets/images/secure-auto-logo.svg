@@ -1,0 +1,25 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="logoTitle logoDesc">
+  <title id="logoTitle">Secure Auto logo</title>
+  <desc id="logoDesc">A modern red shield badge with a white car outline and the initials SA.</desc>
+  <defs>
+    <linearGradient id="shieldGrad" x1="80" y1="64" x2="432" y2="448" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF4A3D"/>
+      <stop offset="1" stop-color="#B7150D"/>
+    </linearGradient>
+    <filter id="shadow" x="0" y="0" width="512" height="512" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+
+  <g filter="url(#shadow)">
+    <path d="M256 40C324 83 390 92 432 94V226C432 334 364 420 256 470C148 420 80 334 80 226V94C122 92 188 83 256 40Z" fill="url(#shieldGrad)"/>
+    <path d="M256 73C314 108 368 116 402 118V224C402 314 346 386 256 430C166 386 110 314 110 224V118C144 116 198 108 256 73Z" fill="#1F1F22" fill-opacity="0.22"/>
+  </g>
+
+  <path d="M169 277C175 248 189 221 212 207C229 197 248 193 272 193C293 193 312 199 328 209C343 219 355 234 363 253" stroke="white" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M160 287H356C368 287 378 297 378 309V330C378 337 372 343 365 343H350C342 343 336 337 336 329V324H178V329C178 337 172 343 164 343H149C142 343 136 337 136 330V311C136 298 147 287 160 287Z" stroke="white" stroke-width="18" stroke-linejoin="round" fill="none"/>
+  <circle cx="186" cy="311" r="16" fill="white"/>
+  <circle cx="326" cy="311" r="16" fill="white"/>
+  <path d="M216 170C230 157 246 150 266 150C281 150 297 154 309 163" stroke="white" stroke-width="14" stroke-linecap="round"/>
+  <text x="256" y="410" text-anchor="middle" fill="white" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="58" letter-spacing="6">SA</text>
+</svg>

@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 
@@ -7,7 +6,7 @@
     <meta name="viewport"
           content="width=device-width, initial-scale=1.0">
 
-    <title>Login | Mobile Auto Basics</title>
+    <title>Login | Secure Auto</title>
 
     <link rel="stylesheet" href="style.css">
     <script src="login.js" defer></script>
@@ -15,19 +14,18 @@
 
 <body>
 
-    <!-- ==================================
-         NAVIGATION BAR
-    ================================== -->
-
     <header>
-        <nav class="navbar">
+        <nav class="navbar container">
 
             <div class="brand">
-                <img src="assets/images/logo.png"
-                     alt="Mobile Auto Basics Logo"
+                <img src="assets/images/SecAuto%20Treadmark%20Logo.png"
+                     alt="Secure Auto logo"
                      class="logo">
 
-                <h2>Mobile Auto Basics</h2>
+                <div>
+                    <h2>Secure Auto</h2>
+                    <p class="brand-subtitle">Capstone Team Project</p>
+                </div>
             </div>
 
             <div class="nav-links">
@@ -37,99 +35,96 @@
         </nav>
     </header>
 
-
-    <!-- ==================================
-         LOGIN SECTION
-    ================================== -->
-
     <main class="login-page">
+        <div class="login-shell container">
+            <section class="login-intro card-surface">
+                <span class="section-tag">Secure Access</span>
+                <h1>Welcome to Secure Auto</h1>
+                <p>
+                    Use one of the demo accounts to test the customer, mechanic, and administrator experiences.
+                    The page connects to the backend authentication system already built in your capstone project.
+                </p>
+                <ul class="login-highlights">
+                    <li>Protected sign in with role selection</li>
+                    <li>Separate dashboard views for each user type</li>
+                    <li>Designed for a clean classroom demonstration</li>
+                </ul>
+            </section>
 
-        <div class="login-container">
+            <section class="login-container card-surface">
 
-            <h1>Welcome Back</h1>
+                <h2>Sign In</h2>
 
-            <p>
-                Sign in to your Mobile Auto Basics account.
-            </p>
+                <p>
+                    Sign in to your Secure Auto account.
+                </p>
 
+                <form id="login-form">
+                    <label for="login-role">
+                        Sign in as
+                    </label>
 
-            <!-- LOGIN FORM -->
-            <form id="login-form">
+                    <select
+                        id="login-role"
+                        name="role"
+                        required
+                    >
+                        <option value="customer">
+                            Customer
+                        </option>
 
-                <!-- Role Selection -->
-                <label for="login-role">
-                    Sign in as
-                </label>
+                        <option value="mechanic">
+                            Mechanic
+                        </option>
 
-                <select
-                    id="login-role"
-                    name="role"
-                    required
-                >
-                    <option value="customer">
-                        Customer
-                    </option>
+                        <option value="admin">
+                            Administrator
+                        </option>
+                    </select>
 
-                    <option value="mechanic">
-                        Mechanic
-                    </option>
+                    <label for="email">
+                        Email Address
+                    </label>
 
-                    <option value="admin">
-                        Administrator
-                    </option>
-                </select>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Enter your email"
+                        autocomplete="username"
+                        required
+                    >
 
+                    <label for="password">
+                        Password
+                    </label>
 
-                <!-- Email Address -->
-                <label for="email">
-                    Email Address
-                </label>
+                    <input
+                        type="password"
+                        id="password"
+                        name="password"
+                        placeholder="Enter your password"
+                        autocomplete="current-password"
+                        required
+                    >
 
-                <input
-                    type="email"
-                    id="email"
-                    name="email"
-                    placeholder="Enter your email"
-                    autocomplete="username"
-                    required
-                >
+                    <button
+                        type="submit"
+                        class="login-submit"
+                    >
+                        Login
+                    </button>
 
+                </form>
 
-                <!-- Password -->
-                <label for="password">
-                    Password
-                </label>
+                <p
+                    id="login-message"
+                    role="status"
+                    aria-live="polite"
+                ></p>
 
-                <input
-                    type="password"
-                    id="password"
-                    name="password"
-                    placeholder="Enter your password"
-                    autocomplete="current-password"
-                    required
-                >
-
-
-                <!-- Login Button -->
-                <button
-                    type="submit"
-                    class="login-submit"
-                >
-                    Login
-                </button>
-
-            </form>
-
-
-            <!-- Login Feedback -->
-            <p
-                id="login-message"
-                role="status"
-                aria-live="polite"
-            ></p>
-
+            </section>
         </div>
-
     </main>
 
 </body>

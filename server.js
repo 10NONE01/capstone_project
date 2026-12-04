@@ -76,7 +76,7 @@ app.use(session({
 app.get("/api/health", (req, res) => {
     res.json({
         status: "ok",
-        message: "Mobile Auto Basics backend is running!"
+        message: "Secure Auto backend is running!"
     });
 });
 

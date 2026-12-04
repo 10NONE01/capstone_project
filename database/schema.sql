@@ -1,5 +1,5 @@
 
--- Mobile Auto Basics
+-- Secure Auto
 -- Authentication database schema
 
 CREATE TABLE IF NOT EXISTS users (
