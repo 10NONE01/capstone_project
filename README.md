@@ -204,8 +204,7 @@ The value looks like two long hexadecimal strings separated by a colon. It is no
 To compare the format across all four demo accounts without displaying their full hashes:
 
 ```sql
-.mode column
-SELECT email, substr(password_hash, 1, 8) AS salt_prefix, length(password_hash) AS stored_length FROM users ORDER BY id;
+sqlite3 -readonly -line database/mobile_auto_basics.db "SELECT email, password_hash FROM users;"
 ```
 
 The included database stores each password in `salt:hash` format, with a 32-character hexadecimal salt (16 random bytes originally) and a 128-character hexadecimal derived hash (64 bytes). The colon makes the stored value 161 characters long.
